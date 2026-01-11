@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luxury Dharma</title>
+  <meta name="description" content="Luxury Dharma — ธรรมะอ่านง่าย โทนหรูหรา ดำ-ทอง" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="luxury-dharma-seal-256.png">
+
+  <style>
+    :root{
+      --bg0:#07070a;
+      --bg1:#0b0b10;
+      --text:#f4f1e8;
+      --muted:rgba(244,241,232,.78);
+      --gold:#d6b15e;
+      --gold2:#f3d58a;
+      --line:rgba(255,255,255,.10);
+      --radius:18px;
+      --shadow:0 24px 70px rgba(0,0,0,.55);
+    }
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(1000px 600px at 20% -10%, rgba(214,177,94,.10), transparent 60%),
+        radial-gradient(900px 500px at 90% 10%, rgba(243,213,138,.08), transparent 55%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      color:var(--text);
+    }
+    .wrap{ max-width:980px; margin:0 auto; padding:0 16px; }
+    header{
+      border-bottom:1px solid var(--line);
+      padding:32px 0 24px;
+      text-align:center;
+    }
+    .seal{
+      width:140px;
+      margin:0 auto 14px;
+      filter: drop-shadow(0 18px 45px rgba(0,0,0,.6));
+    }
+    h1{
+      margin:0;
+      font-size:30px;
+      letter-spacing:.5px;
+      background: linear-gradient(90deg, var(--gold2), var(--gold));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+    .tagline{
+      margin-top:10px;
+      color:var(--muted);
+      line-height:1.8;
+      font-size:15px;
+    }
+    nav{
+      margin-top:18px;
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--text);
+      padding:9px 14px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.12);
+      background:rgba(255,255,255,.03);
+    }
+    main{ padding:26px 0 60px; }
+    section{
+      margin-top:16px;
+      padding:20px;
+      border-radius:var(--radius);
+      background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015));
+      border:1px solid rgba(255,255,255,.10);
+      box-shadow:var(--shadow);
+    }
+    h2{ margin-top:0; font-size:21px; }
+    p{ color:var(--muted); line-height:1.9; }
+    .box{
+      margin-top:10px;
+      padding:12px 14px;
+      border-radius:14px;
+      border:1px solid rgba(214,177,94,.25);
+      background:rgba(0,0,0,.28);
+    }
+    footer{
+      border-top:1px solid var(--line);
+      padding:22px 0;
+      text-align:center;
+      color:rgba(244,241,232,.65);
+    }
+    mjx-container{ margin:0 .1em; }
+  </style>
+
+  <script>
+    window.MathJax = { tex:{ inlineMath:[['\\(','\\)'],['$','$']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+<header>
+  <div class="wrap">
+    <img src="luxury-dharma-seal.png" alt="Luxury Dharma Seal" class="seal">
+    <h1>Luxury Dharma</h1>
+    <p class="tagline">
+      ธรรมะอ่านง่ายสำหรับคนทั่วไป<br>
+      เรียบ หรู ลึก แต่ไม่ยาก
+    </p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section>
+      <h2>ธรรมะ คือ วิธีเข้าใจชีวิต</h2>
+      <p>ยอมรับความจริงก่อน แล้วค่อยแก้ด้วยสติ</p>
+      <div class="box">\( ชีวิตวันนี้ \neq ชีวิตพรุ่งนี้ \)</div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    © Luxury Dharma — Wisdom • Serenity • Enlightenment
+  </div>
+</footer>
+</body>
+</html>
